@@ -1,0 +1,74 @@
+body {
+    background-color: #f8ece4;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    margin: 0px; 
+    
+}
+
+h1, h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+.title {
+    color: #f8ece4;
+    background-color: #263526;
+    text-align: center;
+    padding: 8px;
+    border-top-style:solid;
+    border-top-width: 8px;
+    border-top-color: #bb4e00;
+}
+
+.recipes-container {
+    white-space:nowrap;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.lasagna,
+.mojarra,
+.cocktail {
+    border-radius: 10px;
+    color:#3f2019;
+    display: inline-block;
+    font-size: 12px;
+    background-color: #fbf8f6;
+    border-style:solid;
+    border-top-width: 3px;
+    border-top-color: #bb4e00;
+   
+    border-right-width: 1px;
+    border-right-color: #f8dcc9;
+
+    border-left-width: 1px;
+    border-left-color:  #f8dcc9;
+
+    border-bottom-width: 1px;
+    border-bottom-color:  #f8dcc9;
+
+    width: 200px;
+    height: 200px;
+    white-space: normal;
+    vertical-align:top;
+
+    
+}
+
+
+.lasagna {
+    margin-right: 25px;
+    
+    
+}
+.mojarra {
+    margin-right: 25px;
+    
+}
+
+.cocktail {
+    margin-right: 250px;
+    margin-right: 0px;
+
+}
+
+
