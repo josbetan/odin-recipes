@@ -9,6 +9,10 @@ h1, h2 {
     font-family: Georgia, 'Times New Roman', serif;
 }
 
+h1 {
+    margin-bottom: 4px;
+}
+
 .title {
     color: #f8ece4;
     background-color: #263526;
@@ -17,12 +21,21 @@ h1, h2 {
     border-top-style:solid;
     border-top-width: 8px;
     border-top-color: #bb4e00;
+    
+}
+
+.subtitle {
+    font-size: 10px;
+    font-style: italic;
+    opacity: 0.7;
 }
 
 .recipes-container {
     white-space:nowrap;
     text-align: center;
     margin-top: 100px;
+    box-sizing: border-box;
+   
 }
 
 .lasagna,
@@ -35,7 +48,7 @@ h1, h2 {
     background-color: #fbf8f6;
     border-style:solid;
     border-top-width: 3px;
-    border-top-color: #bb4e00;
+    border-top-color: #c1621e;
    
     border-right-width: 1px;
     border-right-color: #f8dcc9;
@@ -46,22 +59,23 @@ h1, h2 {
     border-bottom-width: 1px;
     border-bottom-color:  #f8dcc9;
 
-    width: 200px;
+    width: 250px;
     height: 200px;
     white-space: normal;
     vertical-align:top;
+
+    padding: 20px;
 
     
 }
 
 
 .lasagna {
-    margin-right: 25px;
-    
-    
+    margin-right: 20px;
+ 
 }
 .mojarra {
-    margin-right: 25px;
+    margin-right: 20px;
     
 }
 
@@ -71,4 +85,42 @@ h1, h2 {
 
 }
 
+h2 {
+    padding: 10px;
+    margin-bottom: 0px;
+    min-height: 48px;
+}
+
+.lasagna p,
+.mojarra p,
+.cocktail p {
+    min-height: 45px;
+}
+
+a {
+    width: 100%;
+    padding: 10px 0;
+    display: inline-block;
+    margin-top: 10px;
+    background-color: #c1621e;
+    color: #fbf8f6;
+    border-radius: 10px;
+    box-sizing: border-box;
+    text-decoration: none;
+    
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    left:0;
+    width: 100%;
+    text-align: center;
+    font-size: 10px;
+    padding: 15px 20px;
+    background-color: #f4e2d7;
+    border-top: 1px solid #e6d5c8;
+    opacity: 0.7;
+
+}
 
